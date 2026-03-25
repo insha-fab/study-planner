@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow"></div>
+
+  <div class="container">
+    <h1>Smart Study Planner</h1>
+
+    <label>Total Topics:</label>
+    <input type="number" id="topics" placeholder="Enter number of topics">
+
+    <label>Exam Date:</label>
+    <input type="date" id="examDate">
+
+    <label>Exam Time:</label>
+    <input type="time" id="examTime">
+
+    <button onclick="calculatePlan()">Generate Plan</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
